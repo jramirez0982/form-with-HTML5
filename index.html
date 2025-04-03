@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>HTML FORM</title>
+</head>
+
+<body>
+        <div class="bg-light container border border-bottom-0 border-secondary px-4 py-2">
+            <h1>Payment for example</h1>
+        </div>
+    <div class="container border border-secondary p-4">
+        
+        <div class="alert alert-danger" role="alert">
+            Some fields are missing
+        </div>
+        <div class="row mt-3">
+            <div class="col-5">
+                <label for="cardNumber" class="form-label">Card #</label>
+                <input type="text" id="cardNumber" name="cardNumber" placeholder="XXXXXXXXXXXXXXXX"class="form-control">
+            </div>
+            <div class="col-3">
+                <label for="cvc" class="form-label">CVC</label>
+                <input type="text" id="cvc" name="cvc" placeholder="0000"class="form-control">
+            </div>
+            <div class="col-4">
+                <label for="amount" class="form-label">Amount</label>
+                <input type="text" id="Amount" name="Amount" placeholder="Amount"class="form-control">
+            </div>
+        </div>
+        
+        <div class="row mt-3">
+            <div class="col-6">
+                <label for="firstName" class="form-label">First Name</label>
+                <input type="text" id="firstName" name="firstName" class="form-control">
+            </div>
+            <div class="col-6">
+                <label for="lastName" class="form-label">Last Name</label>
+                <input type="text" id="lastName" name="stName" class="form-control">
+            </div>
+        </div>
+
+        <div class="row mt-3">
+            
+            <div class="col-6 mb-1">
+                <label for="city" class="form-label">City</label>
+                <input type="text" id="city" name="city" class="form-control">
+            </div>
+
+            <div class="col-3 mb-1">    
+                <label for="state" class="form-label">State</label>
+
+                <select id="state" name="Pick a state" class="form-select">
+                <option value="A">opcionA</option>
+                <option value="B">OpcionB</option>
+                <option value="C">OpcionC</option>
+                </select>
+            </div>
+
+            <div class="col-3 mb-1">
+                <label for="postalCode" class="form-label">Postal Code</label>
+                <input type="text" id="postalCode" name="postalCode" class="form-control">
+            </div>
+        </div>
+
+        <div class="row mt-3 justify-content-between">
+            <div class="col-3">
+                
+                <div class= "bg-secondary container border border-secondary">
+                    <input type="radio" id="master" name="tipo" value="master" form-check>
+                    <label for="master"><i class="fa-brands fa-cc-mastercard"></i></label>
+                    <input type="radio" id="visa" name="tipo" value="visa">
+                    <label for="visa"><i class="fa-brands fa-cc-visa"></i></label>
+                    <input type="radio" id="Dinners" name="tipo" value="dinner">
+                    <label for="Dinners"><i class="fa-brands fa-cc-diners-club"></i></label>
+                    <input type="radio" id="American" name="tipo" value="American">
+                    <label for="American"><i class="fa-brands fa-fedex"></i></label>
+                </div>
+            </div>
+            <div class="col-6">
+                <label for="mensaje" class="form-label">Message</label>
+                <textarea id="mensaje" name="mensaje" rows="4" cols="50" class="form-control"></textarea>
+                <div id="HelpBlock" class="form-text">
+                     Add any notes here.
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
